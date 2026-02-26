@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IFRI — Accueil</title>
+  <meta name="description" content="Institut de Formation et de Recherche en Informatique (IFRI) — Université d'Abomey-Calavi" />
+  <!-- ✅ Aucun CDN / lien externe. Tout est local. -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <!-- =======================
+       HEADER (copie fidèle dans l'esprit)
+       - Logo + menu desktop
+       - Menu mobile (bouton 3 barres)
+       ======================= -->
+  <header class="site-header" id="top">
+    <div class="container header__row">
+      <a class="brand" href="#top" aria-label="Accueil IFRI">
+        <img src="assets/img/logoifri.png" class="brand__logo" alt="Logo IFRI" />
+      </a>
+
+      <nav class="nav nav--desktop" aria-label="Navigation principale">
+        <a class="nav__link is-active" href="#top">Accueil</a>
+
+        <div class="nav__dropdown">
+          <button class="nav__link nav__link--btn" type="button" data-dropdown="gouv" aria-expanded="false">
+            Gouvernance <span class="nav__chev">▾</span>
+          </button>
+          <div class="nav__panel" data-panel="gouv">
+            <a href="#mot-directeur">Mot du directeur</a>
+            <a href="#historique">Historique</a>
+            <a href="#administration">Administration</a>
+            <a href="#distinction">Distinction</a>
+            <a href="#service">Service à la communauté</a>
+            <a href="#ressources">Ressources académiques</a>
+            <a href="#actes">Actes académiques</a>
+          </div>
+        </div>
+
+        <div class="nav__dropdown">
+          <button class="nav__link nav__link--btn" type="button" data-dropdown="formation" aria-expanded="false">
+            Formation <span class="nav__chev">▾</span>
+          </button>
+          <div class="nav__panel" data-panel="formation">
+            <a href="#admission">Admission</a>
+            <a href="#pedagogie">Pédagogie</a>
+            <a href="#licence">Licence</a>
+            <a href="#master">Master</a>
+            <a href="#continue">Formation continue</a>
+            <a href="#doctorat">Doctorat</a>
+          </div>
+        </div>
+
+        <div class="nav__dropdown">
+          <button class="nav__link nav__link--btn" type="button" data-dropdown="recherche" aria-expanded="false">
+            Recherche <span class="nav__chev">▾</span>
+          </button>
+          <div class="nav__panel" data-panel="recherche">
+            <a href="#memoire">Mémoire</a>
+            <a href="#travaux">Travaux des étudiants</a>
+            <a href="#lpi">Laboratoire pédagogique & innovation</a>
+            <a href="#lrsia">Laboratoire de recherche</a>
+          </div>
+        </div>
+
+        <div class="nav__dropdown">
+          <button class="nav__link nav__link--btn" type="button" data-dropdown="vie" aria-expanded="false">
+            Vie estudiantine <span class="nav__chev">▾</span>
+          </button>
+          <div class="nav__panel" data-panel="vie">
+            <a href="#stage">Stage et alternance</a>
+            <a href="#culture">Activités culturelles</a>
+            <a href="#wicsi">WICSI</a>
+            <a href="#alumni">Alumni</a>
+            <a href="#galerie">Galerie</a>
+          </div>
+        </div>
+
+        <a class="nav__link" href="#cooperation">Coopération</a>
+
+        <div class="nav__dropdown">
+          <button class="nav__link nav__link--btn" type="button" data-dropdown="actus" aria-expanded="false">
+            Actualités <span class="nav__chev">▾</span>
+          </button>
+          <div class="nav__panel" data-panel="actus">
+            <a href="#actualites">Activités</a>
+            <a href="#actualites">Evènements</a>
+            <a href="#actualites">Notes d'informations</a>
+          </div>
+        </div>
+
+        <a class="nav__link" href="#contact">Contact</a>
+      </nav>
+
+      <!-- bouton burger (3 barres) -->
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- MENU MOBILE (accordéon, fidèle au site) -->
+    <div class="mobile" id="mobileMenu" hidden>
+      <div class="container mobile__inner">
+        <a class="mobile__link" href="#top">Accueil</a>
+
+        <button class="mobile__group" type="button" data-acc="gouv" aria-expanded="false">
+          Gouvernance <span class="nav__chev">▾</span>
+        </button>
+        <div class="mobile__panel" data-acc-panel="gouv" hidden>
+          <a href="#mot-directeur">Mot du directeur</a>
+          <a href="#historique">Historique</a>
+          <a href="#administration">Administration</a>
+          <a href="#distinction">Distinction</a>
+          <a href="#service">Service à la communauté</a>
+          <a href="#ressources">Ressources académiques</a>
+          <a href="#actes">Actes académiques</a>
+        </div>
+
+        <button class="mobile__group" type="button" data-acc="formation" aria-expanded="false">
+          Formation <span class="nav__chev">▾</span>
+        </button>
+        <div class="mobile__panel" data-acc-panel="formation" hidden>
+          <a href="#admission">Admission</a>
+          <a href="#pedagogie">Pédagogie</a>
+          <a href="#licence">Licence</a>
+          <a href="#master">Master</a>
+          <a href="#continue">Formation continue</a>
+          <a href="#doctorat">Doctorat</a>
+        </div>
+
+        <button class="mobile__group" type="button" data-acc="recherche" aria-expanded="false">
+          Recherche <span class="nav__chev">▾</span>
+        </button>
+        <div class="mobile__panel" data-acc-panel="recherche" hidden>
+          <a href="#memoire">Mémoire</a>
+          <a href="#travaux">Travaux des étudiants</a>
+          <a href="#lpi">Laboratoire pédagogique & innovation</a>
+          <a href="#lrsia">Laboratoire de recherche</a>
+        </div>
+
+        <button class="mobile__group" type="button" data-acc="vie" aria-expanded="false">
+          Vie estudiantine <span class="nav__chev">▾</span>
+        </button>
+        <div class="mobile__panel" data-acc-panel="vie" hidden>
+          <a href="#stage">Stage et alternance</a>
+          <a href="#culture">Activités culturelles</a>
+          <a href="#wicsi">WICSI</a>
+          <a href="#alumni">Alumni</a>
+          <a href="#galerie">Galerie</a>
+        </div>
+
+        <a class="mobile__link" href="#cooperation">Coopération</a>
+
+        <button class="mobile__group" type="button" data-acc="actus" aria-expanded="false">
+          Actualités <span class="nav__chev">▾</span>
+        </button>
+        <div class="mobile__panel" data-acc-panel="actus" hidden>
+          <a href="#actualites">Activités</a>
+          <a href="#actualites">Evènements</a>
+          <a href="#actualites">Notes d'informations</a>
+        </div>
+
+        <a class="mobile__link" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =======================
+       HERO
+       - Grand visuel (comme sur le site)
+       - Titre + CTA
+       ======================= -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="assets/img/annee01.png" alt="" aria-hidden="true" />
+    </div>
+
+    <div class="container hero__content">
+      <h1 class="hero__title">Débutez votre carrière dans un domaine prometteur dès maintenant&nbsp;!</h1>
+      <p class="hero__kicker">INSTITUT DE FORMATION ET DE RECHERCHE EN INFORMATIQUE (IFRI)</p>
+      <p class="hero__sub">Nous bâtissons l'excellence</p>
+      <p class="hero__sub hero__sub--small">UNIVERSITÉ D'ABOMEY-CALAVI — MINISTÈRE DE L'ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE SCIENTIFIQUE</p>
+
+      <a class="btn btn--primary" href="#catalogue">Découvrez nos formations</a>
+    </div>
+  </section>
+
+  <!-- =======================
+       ACTUALITÉS (carrousel type "cards")
+       ======================= -->
+  <section class="section" id="actualites">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title">Actualités</h2>
+      </div>
+
+      <div class="carousel" data-carousel="news">
+        <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Précédent" data-carousel-prev>‹</button>
+
+        <div class="carousel__viewport" data-carousel-viewport>
+          <div class="carousel__track" data-carousel-track>
+            <article class="news-card">
+              <h3 class="news-card__title">Cérémonie de remise de diplôme de Licence et de Master</h3>
+              <p class="news-card__date">14/02/2022</p>
+              <a class="news-card__link" href="#contact">Lire plus</a>
+            </article>
+
+            <article class="news-card">
+              <h3 class="news-card__title">Master 2024-2025</h3>
+              <p class="news-card__date">18/06/2024</p>
+              <a class="news-card__link" href="#admission">Lire plus</a>
+            </article>
+
+            <article class="news-card">
+              <h3 class="news-card__title">Licence 2024-2025</h3>
+              <p class="news-card__date">18/06/2024</p>
+              <a class="news-card__link" href="#admission">Lire plus</a>
+            </article>
+
+            <article class="news-card">
+              <h3 class="news-card__title">Benin Workshop on Artificial Intelligence (BWAI 2022)</h3>
+              <p class="news-card__date">09/12/2022</p>
+              <a class="news-card__link" href="#contact">Lire plus</a>
+            </article>
+
+            <article class="news-card">
+              <h3 class="news-card__title">BWAI-21 : 2ème édition (20–24 déc. 2021)</h3>
+              <p class="news-card__date">17/02/2022</p>
+              <a class="news-card__link" href="#contact">Lire plus</a>
+            </article>
+          </div>
+        </div>
+
+        <button class="carousel__btn carousel__btn--next" type="button" aria-label="Suivant" data-carousel-next>›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       3 BLOCS : Innovation / Recherche / Certification
+       ======================= -->
+  <section class="section section--alt" id="catalogue">
+    <div class="container">
+      <div class="feature-grid">
+        <article class="feature">
+          <img class="feature__icon" src="assets/img/icon-innovation.png" alt="" aria-hidden="true" />
+          <h3 class="feature__title">Innovation</h3>
+          <p class="feature__text">
+            Les étudiants de l'IFRI sont formés avec le goût pour l'innovation et l'entreprenariat afin de développer des solutions.
+          </p>
+        </article>
+
+        <article class="feature">
+          <img class="feature__icon" src="assets/img/icon-recherche.png" alt="" aria-hidden="true" />
+          <h3 class="feature__title">Recherche</h3>
+          <p class="feature__text">
+            L'institut dispose d'un laboratoire de recherche en science informatique et application pour mener des travaux de recherches et d'innovations.
+          </p>
+        </article>
+
+        <article class="feature">
+          <img class="feature__icon" src="assets/img/icon-certification.png" alt="" aria-hidden="true" />
+          <h3 class="feature__title">Certification</h3>
+          <p class="feature__text">
+            Nos étudiants suivent des cours de certifications (CCNA, CND, CEH, Mikrotik, Oracle, etc.).
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Mot du directeur + vidéo poster
+       ======================= -->
+  <section class="section" id="mot-directeur">
+    <div class="container split">
+      <div class="split__left">
+        <h2 class="section__title">Mot du directeur</h2>
+        <p class="lead">
+          La vocation de l'IFRI de l'Université d'Abomey-Calavi est de former des apprenants capables de devenir des acteurs de solutions informatiques aux différents problèmes de société.
+        </p>
+        <p class="muted">
+          (Texte résumé de la page d'accueil — tu peux remplacer par l'intégralité si tu veux.)
+        </p>
+        <a class="btn btn--outline" href="#contact">Lire plus</a>
+      </div>
+
+      <div class="split__right">
+        <div class="video-card" role="img" aria-label="Vidéo IFRI">
+          <img src="assets/img/video_poster.png" alt="Vidéo IFRI (image)" />
+          <div class="video-card__btn">▶ Lire la vidéo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Statistiques (grille comme sur le site)
+       ======================= -->
+  <section class="section section--alt" id="admission">
+    <div class="container">
+      <h2 class="section__title section__title--center">NOS DERNIÈRES STATISTIQUES</h2>
+
+      <div class="stats">
+        <div class="stat"><p class="stat__label">Distinctions</p><p class="stat__value"><span class="js-count" data-target="9">0</span></p></div>
+        <div class="stat"><p class="stat__label">Filières en Licence</p><p class="stat__value"><span class="js-count" data-target="6">0</span></p></div>
+        <div class="stat"><p class="stat__label">Filières en Master</p><p class="stat__value"><span class="js-count" data-target="3">0</span></p></div>
+        <div class="stat"><p class="stat__label">Filières en Doctorat</p><p class="stat__value"><span class="js-count" data-target="0">0</span></p></div>
+        <div class="stat"><p class="stat__label">Formations</p><p class="stat__value"><span class="js-count" data-target="9">0</span></p></div>
+        <div class="stat"><p class="stat__label">Étudiants</p><p class="stat__value"><span class="js-count" data-target="1217">0</span></p></div>
+        <div class="stat"><p class="stat__label">Admis</p><p class="stat__value"><span class="js-count" data-target="1191">0</span></p></div>
+      </div>
+
+      <div class="admission">
+        <h2 class="section__title">Admission</h2>
+        <a class="btn btn--primary" href="#contact">Lire toute l'information</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Partenaires (table responsive)
+       ======================= -->
+  <section class="section" id="partenaires">
+    <div class="container">
+      <h2 class="section__title">NOS PARTENAIRES</h2>
+
+      <div class="table-wrap" role="region" aria-label="Table partenaires" tabindex="0">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Logo</th>
+              <th>Nom partenaire</th>
+              <th>Situation géographique</th>
+              <th>Domaine d'activité</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-uclouvain.png" alt="UCLouvain" /></td>
+              <td>Université Catholique de Louvain</td>
+              <td>Belgique</td>
+              <td>Enseignement supérieur et recherche</td>
+            </tr>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-eneam.png" alt="ENEAM" /></td>
+              <td>ENEAM</td>
+              <td>UAC, Abomey-Calavi</td>
+              <td>Économie appliquée, gestion et management</td>
+            </tr>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-epac.png" alt="EPAC" /></td>
+              <td>EPAC</td>
+              <td>UAC, Abomey-Calavi</td>
+              <td>Ingénierie et technologies appliquées</td>
+            </tr>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-imsp.png" alt="IMSP" /></td>
+              <td>IMSP</td>
+              <td>Dangbo, Bénin</td>
+              <td>Recherche & formation (mathématiques, sciences physiques)</td>
+            </tr>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-danktic.png" alt="Danktic Consulting" /></td>
+              <td>Danktic Consulting</td>
+              <td>Cotonou, Bénin</td>
+              <td>Conseil en TIC</td>
+            </tr>
+            <tr>
+              <td><img class="partner-logo" src="assets/img/partner-opensi.png" alt="OPENSI" /></td>
+              <td>OPENSI</td>
+              <td>Cotonou, Bénin</td>
+              <td>Solutions informatiques & services numériques</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="btn-row">
+        <a class="btn btn--outline" href="#contact">Tout voir</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Témoignages (carrousel + points)
+       ======================= -->
+  <section class="section section--alt" id="temoignages">
+    <div class="container">
+      <h2 class="section__title">Nos étudiants témoignent</h2>
+
+      <div class="carousel carousel--quotes" data-carousel="quotes">
+        <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Précédent" data-carousel-prev>‹</button>
+
+        <div class="carousel__viewport" data-carousel-viewport>
+          <div class="carousel__track" data-carousel-track>
+            <article class="quote">
+              <p class="quote__text">“Je me suis inscrite en licence professionnelle de Sécurité Informatique à IFRI car ici on a accès à une formation de qualité et une bonne ambiance de travail.”</p>
+              <div class="quote__person">
+                <img class="quote__avatar" src="assets/img/temoin-1.jpg" alt="CODJIA DÉBORA FIFAMÈ" />
+                <div>
+                  <p class="quote__name">CODJIA DÉBORA FIFAMÈ</p>
+                  <p class="quote__role">Etudiante en Sécurité Informatique</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="quote">
+              <p class="quote__text">“IFRI est la meilleure école informatique du Bénin, par excellence. Elle nous offre une formation hyper rigoureuse, avec beaucoup de pression mais on apprend beaucoup de choses.”</p>
+              <div class="quote__person">
+                <img class="quote__avatar" src="assets/img/temoin-2.jpg" alt="OROU BADE Aïchatou" />
+                <div>
+                  <p class="quote__name">OROU BADE Aïchatou</p>
+                  <p class="quote__role">Étudiante en fin de formation</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="quote">
+              <p class="quote__text">“M'inscrire en licence professionnelle de Sécurité informatique à IFRI a été le bon choix pour moi… programme rigoureux qui me mettait au défi chaque jour.”</p>
+              <div class="quote__person">
+                <img class="quote__avatar" src="assets/img/temoin-3.jpg" alt="MICHOAGAN Hospice" />
+                <div>
+                  <p class="quote__name">MICHOAGAN Hospice</p>
+                  <p class="quote__role">Technicien en Sécurité Informatique</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <button class="carousel__btn carousel__btn--next" type="button" aria-label="Suivant" data-carousel-next>›</button>
+
+        <div class="dots" data-carousel-dots aria-label="Pagination témoignages"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Catalogue des formations (IMAGE MANQUANTE => ajoutée)
+       ======================= -->
+  <section class="section" id="catalogue-formations">
+    <div class="container">
+      <h2 class="section__title">Catalogue des formations</h2>
+      <div class="catalogue">
+        <img src="assets/img/catalogue-formations.png" alt="Catalogue des formations IFRI" />
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+       Contact (local)
+       ======================= -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title">Contact</h2>
+
+      <div class="contact">
+        <form class="form" id="contactForm">
+          <div class="form__row">
+            <label class="field">
+              <span>Nom</span>
+              <input required name="nom" />
+            </label>
+            <label class="field">
+              <span>Prénom</span>
+              <input required name="prenom" />
+            </label>
+          </div>
+
+          <div class="form__row">
+            <label class="field">
+              <span>Email</span>
+              <input required type="email" name="email" />
+            </label>
+            <label class="field">
+              <span>Objet</span>
+              <input required name="objet" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Message</span>
+            <textarea required name="message" rows="5"></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="submit">Envoyer</button>
+          <p class="form__hint" id="formHint" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <h3>IFRI</h3>
+        <a href="#mot-directeur">Mot du directeur</a>
+        <a href="#historique">Historique</a>
+        <a href="#administration">Administration</a>
+        <a href="#pedagogie">Pédagogie</a>
+        <a href="#distinction">Distinction</a>
+        <a href="#contact">Contact</a>
+        <a href="#service">Service à la communauté</a>
+      </div>
+
+      <div class="footer__col">
+        <h3>En plus</h3>
+        <a href="#admission">Admission</a>
+        <a href="#catalogue">Formation</a>
+        <a href="#lrsia">Laboratoire</a>
+        <a href="#cooperation">Coopération</a>
+        <a href="#memoire">Mémoire</a>
+        <a href="#travaux">Travaux étudiants</a>
+      </div>
+
+      <div class="footer__col">
+        <h3>Vie estudiantine</h3>
+        <a href="#stage">Stage et alternance</a>
+        <a href="#wicsi">WICSI</a>
+        <a href="#culture">Activités culturelles</a>
+        <a href="#alumni">Alumni</a>
+        <a href="#galerie">Galerie</a>
+      </div>
+
+      <div class="footer__col footer__col--copy">
+        <img class="footer__logo" src="assets/img/logoifri.png" alt="Logo IFRI" />
+        <p>Copyright IFRI-UAC <span id="year"></span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js" defer></script>
+</body>
+</html>
